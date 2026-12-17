@@ -1,0 +1,39 @@
+{
+  "models": [
+    {
+      "id": "sd15",
+      "name": "Stable Diffusion 1.5",
+      "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "kind": "diffusers",
+      "size_hint": "about 2.1 GB (fp16)",
+      "description": "The classic SD 1.5 base model, 512x512. Best quality of the list; best on a GPU."
+    },
+    {
+      "id": "tiny-sd",
+      "name": "Tiny SD (Segmind)",
+      "repo": "segmind/tiny-sd",
+      "kind": "diffusers",
+      "max_gb": 2.0,
+      "size_hint": "under 2 GB (checked before download)",
+      "description": "Distilled SD 1.x, much smaller and faster. Good default for CPU-only machines."
+    },
+    {
+      "id": "small-sd",
+      "name": "Small SD (Segmind)",
+      "repo": "segmind/small-sd",
+      "kind": "diffusers",
+      "max_gb": 2.0,
+      "size_hint": "under 2 GB (checked before download)",
+      "description": "Distilled SD 1.x, a bit larger than Tiny SD with better detail."
+    },
+    {
+      "id": "bk-sdm-small",
+      "name": "BK-SDM Small",
+      "repo": "nota-ai/bk-sdm-small",
+      "kind": "diffusers",
+      "max_gb": 2.0,
+      "size_hint": "under 2 GB (checked before download)",
+      "description": "Block-pruned SD 1.4 from Nota AI. Lightweight alternative."
+    }
+  ]
+}

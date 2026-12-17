@@ -1,0 +1,11 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.5
+huggingface_hub>=0.24
+diffusers>=0.30
+transformers>=4.40
+accelerate>=0.30
+safetensors>=0.4
+pillow>=10
+psutil>=5.9
+# torch is installed by `python run.py setup` so it matches your GPU (CUDA / ROCm / CPU)
